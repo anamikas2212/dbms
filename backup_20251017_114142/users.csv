@@ -1,0 +1,4 @@
+user_id,username,password,full_name,role,linked_id,created_at
+1,admin,admin123,System Administrator,Admin,,2025-10-16 21:12:02
+2,john,pass123,John Doe,Employee,1.0,2025-10-16 21:19:12
+3,jane,pass123,Jane Smith,Student,1.0,2025-10-16 21:19:23

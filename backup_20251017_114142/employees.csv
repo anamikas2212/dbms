@@ -1,0 +1,4 @@
+emp_id,name,designation,department,base_salary,joined_date,email,phone,status,created_at
+1,John Doe,Manager,Finance,50000.0,2023-01-15,john@example.com,1234567890,Active,2025-10-16 21:18:45
+2,Anamika S Nair,Manager,IT,200000.0,2024-12-22,u2303037@rajagiri.edu.in,8882883929,Active,2025-10-16 21:35:58
+3,Cambridge Ray,Jnr Manager,HR,100000.0,2025-05-15,u2303030@rajagiri.edu.in,1234567890,Active,2025-10-16 21:37:11
